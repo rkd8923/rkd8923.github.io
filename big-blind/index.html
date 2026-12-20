@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Big Blind는 로그인 없이 사용할 수 있는 개인 홀덤 기록장입니다. 기기 장부는 직접 가져오기를 선택할 때만 서버에 복사됩니다. 로그인한 뒤 작성하는 계정 장부는 자동으로 동기화됩니다.">
+<title>개인정보처리방침 · Big Blind - 홀덤 기록장</title>
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="icon" href="blue.png">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">본문으로 이동</a>
+<header>
+<a class="brand" href="index.html" aria-label="Big Blind · 개인정보처리방침">
+<span class="chips" aria-hidden="true">
+<img src="blue.png" alt="" width="40" height="40">
+<img src="orange.png" alt="" width="40" height="40">
+</span>big blind</a>
+<a class="language" lang="en" hreflang="en" href="en/index.html">English</a>
+</header>
+<main>
+<div class="intro">
+<div class="meta">시행일 <time datetime="2026-12-20">2026년 12월 20일</time> · Big Blind 운영팀</div>
+<h1>개인정보처리방침</h1>
+<p>Big Blind는 로그인 없이 사용할 수 있는 개인 홀덤 기록장입니다. 기기 장부는 직접 가져오기를 선택할 때만 서버에 복사됩니다. 로그인한 뒤 작성하는 계정 장부는 자동으로 동기화됩니다.</p>
+<div class="actions"><a class="switch" href="delete-account/index.html">계정 삭제 요청 <span aria-hidden="true">→</span></a><a class="email" href="mailto:rkd8923@icloud.com" aria-label="Big Blind 운영팀에 이메일 보내기 · rkd8923@icloud.com">rkd8923@icloud.com</a></div>
+</div>
+<div class="layout">
+<nav aria-label="목차">
+<div class="wide"><h2>목차</h2><ol><li><a href="#device">기기에만 저장하는 정보</a></li><li><a href="#account">계정과 로그인</a></li><li><a href="#sync">동기화하는 장부</a></li><li><a href="#feedback">의견 보내기와 CSV 내보내기</a></li><li><a href="#retention">보관 기간과 파기</a></li><li><a href="#deletion">계정 삭제 방법</a></li><li><a href="#copies">직접 지워야 하는 사본</a></li><li><a href="#providers">처리 위탁과 국외 처리</a></li><li><a href="#security">접속 기록과 보호 조치</a></li><li><a href="#website">공개 페이지 방문 기록</a></li><li><a href="#rights">이용자의 권리와 문의</a></li><li><a href="#contact">개인정보 보호 담당 부서와 연락처</a></li><li><a href="#changes">방침 변경</a></li></ol></div>
+<details><summary>목차</summary><ol><li><a href="#device">기기에만 저장하는 정보</a></li><li><a href="#account">계정과 로그인</a></li><li><a href="#sync">동기화하는 장부</a></li><li><a href="#feedback">의견 보내기와 CSV 내보내기</a></li><li><a href="#retention">보관 기간과 파기</a></li><li><a href="#deletion">계정 삭제 방법</a></li><li><a href="#copies">직접 지워야 하는 사본</a></li><li><a href="#providers">처리 위탁과 국외 처리</a></li><li><a href="#security">접속 기록과 보호 조치</a></li><li><a href="#website">공개 페이지 방문 기록</a></li><li><a href="#rights">이용자의 권리와 문의</a></li><li><a href="#contact">개인정보 보호 담당 부서와 연락처</a></li><li><a href="#changes">방침 변경</a></li></ol></details>
+</nav>
+<article id="content" tabindex="-1" aria-label="개인정보처리방침">
+<section id="device" tabindex="-1" aria-labelledby="h-device">
+<h2 id="h-device"><span aria-hidden="true">01</span>기기에만 저장하는 정보</h2>
+<p>로그인하지 않으면 게임과 입출금 기록, 메모, 목표, 오늘의 핸드를 이 기기에서만 처리합니다. 기록을 정리하고 손익과 통계를 보여 주는 데 사용합니다. 화면 모드, 효과음, 햅틱과 금액 숨김은 로그인 후에도 기기에만 저장합니다.</p>
+<p>장소는 직접 입력하는 항목입니다. GPS 위치나 연락처를 읽지 않으며, 실제 결제나 송금을 처리하지 않습니다.</p>
+<p>iOS 기기 백업에는 사용자의 Apple 백업 설정이 적용됩니다. Android 앱은 장부를 자동 백업 대상에서 제외합니다.</p>
+
+</section>
+<section id="account" tabindex="-1" aria-labelledby="h-account">
+<h2 id="h-account"><span aria-hidden="true">02</span>계정과 로그인</h2>
+<p>동기화를 원할 때만 계정을 만드세요. 이메일 가입과 로그인에는 이메일 주소와 비밀번호가 필요합니다. Supabase Auth가 이메일 확인과 본인 인증을 처리하고 비밀번호는 해시값으로 저장합니다. ‘Apple로 로그인’을 선택할 수 있는 버전에서는 Apple이 전달한 인증 토큰과 이메일 주소(제공된 경우)를 사용합니다.</p>
+<p>계정 ID로 장부를 구분하고, 로그인 상태를 유지하기 위해 인증 토큰을 기기에 보관합니다. 가입하지 않아도 기록과 CSV 내보내기를 이용할 수 있습니다.</p>
+
+</section>
+<section id="sync" tabindex="-1" aria-labelledby="h-sync">
+<h2 id="h-sync"><span aria-hidden="true">03</span>동기화하는 장부</h2>
+<p>로그인하면 계정 장부의 변경 사항을 서버에 전송합니다. 같은 계정으로 다른 기기에서 복원하고 수정 내용을 맞추기 위해 기록 ID, 게임 종류와 시각, 블라인드, 바이인과 회수액, 입출금액, 순위와 참가자 수, 장소, 메모, 휴지통 내역, 챌린지, 오늘의 핸드, 언어와 통화, 변경 시각 및 버전을 처리합니다.</p>
+<p>로그인 전 기기 장부는 ‘이 기기 기록 가져오기’를 확인할 때만 계정으로 복사합니다. 원본은 기기에 남습니다. 인터넷 연결이 끊기면 변경 사항을 기기에 저장하고 앱 사용 중 다시 연결되면 동기화를 재시도합니다.</p>
+
+</section>
+<section id="feedback" tabindex="-1" aria-labelledby="h-feedback">
+<h2 id="h-feedback"><span aria-hidden="true">04</span>의견 보내기와 CSV 내보내기</h2>
+<p>로그인 후 의견을 보내면 기능 개선과 오류 확인을 위해 계정 ID, 요청 ID, 의견 유형, 본문과 전송 시각을 저장합니다. 장부는 자동으로 첨부되지 않습니다. 비밀번호, 인증번호나 다른 사람의 개인정보를 적지 마세요.</p>
+<p>CSV는 기기에서 만들며 진행 중인 게임을 포함하고 휴지통은 제외합니다. 금액을 숨겨도 실제 금액과 메모가 들어갑니다. 직접 선택한 앱이나 저장 위치로 전달한 사본은 해당 서비스에서 관리하고 삭제해야 합니다.</p>
+
+</section>
+<section id="retention" tabindex="-1" aria-labelledby="h-retention">
+<h2 id="h-retention"><span aria-hidden="true">05</span>보관 기간과 파기</h2>
+<p>계정 정보와 동기화한 장부, 보낸 의견은 계정을 삭제할 때까지 보관합니다. 기록을 휴지통으로 옮기면 복원할 수 있도록 장부에 남고 계정 장부에서는 이 상태도 동기화됩니다. 로그아웃은 동기화를 멈춥니다. 서버와 기기의 계정 장부는 그대로 남습니다.</p>
+<p>기기 장부와 동기화 충돌을 해결하기 전 저장한 사본은 기기의 앱 저장소에 남습니다. 계정용 사본은 해당 기기에서 계정을 삭제할 때 함께 지웁니다. CSV 공유용 임시 파일은 iOS에서는 공유가 끝날 때 또는 다음 실행 시, Android에서는 생성 후 24시간이 지난 뒤 앱을 다시 시작할 때 정리합니다.</p>
+<p>처리 목적이 끝나거나 보관 기간이 지나면 운영 데이터베이스와 앱 저장소에서 해당 자료를 삭제합니다. 법령상 보존 의무가 있는 자료는 필요한 범위에서 분리해 보관하고 기간이 끝나면 파기합니다.</p>
+
+</section>
+<section id="deletion" tabindex="-1" aria-labelledby="h-deletion">
+<h2 id="h-deletion"><span aria-hidden="true">06</span>계정 삭제 방법</h2>
+<p>로그인한 상태에서 설정 → 계정 삭제를 열고 표시된 계정을 확인한 뒤 ‘계정 영구 삭제’를 선택하세요. 삭제가 완료되면 서버에서 로그인 계정, 동기화한 장부와 휴지통 내역, 보낸 의견이 삭제됩니다. 되돌릴 수 없습니다.</p>
+<p>앱에서 삭제하면 그 기기의 계정 사본과 미전송 변경 사항도 지웁니다. 기기 사본을 지우지 못했다는 안내가 표시되면 해당 기기의 앱 데이터도 직접 삭제해 주세요.</p>
+<a class="switch" href="delete-account/index.html">계정 삭제 요청 <span aria-hidden="true">→</span></a>
+</section>
+<section id="copies" tabindex="-1" aria-labelledby="h-copies">
+<h2 id="h-copies"><span aria-hidden="true">07</span>직접 지워야 하는 사본</h2>
+<p>로그인 전 장부, 다른 기기의 사본, 내보낸 CSV와 기기 백업은 계정 삭제로 지워지지 않습니다. 이메일로 요청하면 운영팀은 서버 자료만 삭제할 수 있습니다. 기기에 남은 자료는 직접 지워야 합니다.</p>
+<p>기기 기록까지 지우려면 필요한 자료를 먼저 보관한 뒤 각 기기에서 앱을 삭제하거나 Android 설정에서 앱 저장공간을 지우세요. iOS에서는 앱 정리하기 대신 ‘앱 삭제’를 선택하세요. 백업과 공유 파일은 해당 서비스에서 따로 삭제하세요. 앱만 삭제하면 서버 계정은 남습니다.</p>
+
+</section>
+<section id="providers" tabindex="-1" aria-labelledby="h-providers">
+<h2 id="h-providers"><span aria-hidden="true">08</span>처리 위탁과 국외 처리</h2>
+<p>Big Blind는 계정 인증, 확인 메일 발송, 장부 동기화와 의견 저장을 Supabase, Inc.에 맡깁니다. 주 데이터베이스는 대한민국 서울에 있습니다. 개인정보를 판매하거나 광고에 이용하지 않으며, 이용자의 동의나 법적 근거 없이 제3자에게 제공하지 않습니다.</p>
+<p>가입, 로그인, 동기화, 의견 전송 시 해당 정보가 암호화된 연결로 전송됩니다. 메일 전달, 보안과 기술 지원 과정에서 미국의 Supabase와 그 하위 처리업체가 필요한 정보를 국외에서 처리할 수 있습니다. 보관 기간은 각 항목의 설명을 따릅니다. 서비스 제공업체인 Supabase의 개인정보 문의처는 privacy@supabase.com입니다.</p>
+<p>계정 서비스의 처리를 원하지 않으면 가입하지 않고 기기 장부를 이용할 수 있습니다. 이미 가입했다면 로그아웃으로 동기화를 중단하고 계정 삭제로 서버의 장부를 지울 수 있습니다.</p>
+
+</section>
+<section id="security" tabindex="-1" aria-labelledby="h-security">
+<h2 id="h-security"><span aria-hidden="true">09</span>접속 기록과 보호 조치</h2>
+<p>로그인 확인, 부정 이용 방지와 오류 조사를 위해 서버가 IP 주소, 접속 시각, 요청 경로, 응답 상태와 인증 이벤트를 기록할 수 있습니다. 현재 Supabase 요금제의 인증 감사 로그와 API·데이터베이스 로그 보관 기간은 24시간입니다. 계정 삭제 후에도 이 기간이 끝날 때까지 해당 로그가 남을 수 있습니다.</p>
+<p>앱은 정보를 HTTPS로 전송하고 서버는 로그인한 계정별로 장부 접근을 제한합니다. 로그인 토큰은 iOS 키체인 또는 Android Keystore로 보호합니다. 광고 식별자를 수집하거나 다른 회사의 앱과 웹사이트에서 이용자를 추적하지 않습니다.</p>
+
+</section>
+<section id="website" tabindex="-1" aria-labelledby="h-website">
+<h2 id="h-website"><span aria-hidden="true">10</span>공개 페이지 방문 기록</h2>
+<p>방침과 계정 삭제 안내 페이지는 로그인 없이 볼 수 있습니다. Big Blind는 이 페이지에 광고, 분석 도구나 추적 쿠키를 사용하지 않습니다. 웹페이지를 열면 미국 GitHub, Inc.가 GitHub Pages를 제공하는 과정에서 보안 목적으로 IP 주소를 기록하고 자체 개인정보처리방침에 따라 보관합니다. 앱에서 내장 방침을 읽으면 이 페이지에 접속하지 않습니다.</p>
+
+</section>
+<section id="rights" tabindex="-1" aria-labelledby="h-rights">
+<h2 id="h-rights"><span aria-hidden="true">11</span>이용자의 권리와 문의</h2>
+<p>본인이나 법정대리인은 개인정보 열람, 정정, 삭제, 처리 정지, 동의 철회나 고충 처리를 요청할 수 있습니다. 앱에서 장부를 직접 확인하고 수정하거나 CSV로 내보낼 수 있습니다. 로그인한 경우 설정 → 개발자에게 의견 보내기 → 기타에서 요청 내용을 남길 수 있습니다.</p>
+<p>요청을 처리할 때 본인 또는 대리 권한을 확인하고, 법령상 제한이 있으면 그 사유를 안내합니다. 국내에서는 개인정보침해 신고센터(118)와 개인정보분쟁조정위원회(1833-6972)에도 도움을 요청할 수 있습니다.</p>
+<p>아동의 개인정보가 잘못 등록된 경우 법정대리인이 확인과 삭제를 요청할 수 있습니다. 문의 내용에는 장부나 신분증 사본을 첨부하지 마세요.</p>
+
+</section>
+<section id="contact" tabindex="-1" aria-labelledby="h-contact">
+<h2 id="h-contact"><span aria-hidden="true">12</span>개인정보 보호 담당 부서와 연락처</h2>
+<p>Big Blind 운영팀이 개인정보 문의와 열람·삭제 요청을 담당합니다. 이메일로 문의하면 회신 주소, 문의 내용, 접수 일시와 본인 확인에 필요한 최소한의 정보를 요청 처리와 회신에만 사용합니다. 처리와 회신을 마치면 문의 메일과 확인 자료를 삭제합니다. 비밀번호나 인증번호는 요청하지 않습니다.</p>
+<p>운영팀은 Apple의 iCloud Mail을 사용합니다. 메일을 보내면 발신 주소, 전송 시각과 본문이 전자적으로 전달됩니다. 국내 iCloud 서비스 제공자인 Apple Services Pte. Ltd.(싱가포르)는 메일 전달·보관 및 보안을 위해 미국, EU, 영국 등 국외 서버에서 이를 처리할 수 있습니다. Apple의 개인정보 관련 문의는 apple.com/kr/privacy/contact에서 받습니다.</p>
+<p>이메일 전송을 원하지 않으면 앱에서 ‘계정 삭제’ 또는 ‘개발자에게 의견 보내기’를 이용할 수 있습니다.</p>
+<p>Big Blind 운영팀 · <a class="email" href="mailto:rkd8923@icloud.com" aria-label="Big Blind 운영팀에 이메일 보내기 · rkd8923@icloud.com">rkd8923@icloud.com</a></p>
+</section>
+<section id="changes" tabindex="-1" aria-labelledby="h-changes">
+<h2 id="h-changes"><span aria-hidden="true">13</span>방침 변경</h2>
+<p>방침이 변경되면 시행일과 주요 변경 사항을 앱 또는 공개 방침 페이지에 안내합니다. 필요한 경우 별도로 동의를 받습니다.</p>
+
+</section>
+</article>
+</div>
+</main>
+<footer><span>Big Blind 운영팀</span><a class="switch" href="delete-account/index.html">계정 삭제 요청 <span aria-hidden="true">→</span></a><a href="#top">맨 위로 ↑</a></footer>
+</body>
+</html>
